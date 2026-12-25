@@ -27,13 +27,9 @@
   --shadow:0 22px 65px rgba(0,0,0,.35);
 }
 
-* {
-  box-sizing:border-box;
-}
+* { box-sizing:border-box; }
 
-html {
-  scroll-behavior:smooth;
-}
+html { scroll-behavior:smooth; }
 
 body {
   margin:0;
@@ -44,14 +40,8 @@ body {
   overflow-x:hidden;
 }
 
-a {
-  color:inherit;
-  text-decoration:none;
-}
-
-button,input {
-  font:inherit;
-}
+a { color:inherit; text-decoration:none; }
+button,input { font:inherit; }
 
 /* BACKGROUND */
 
@@ -92,9 +82,7 @@ button,input {
 }
 
 @keyframes floatGlow {
-  to {
-    transform:translate(8vw,-5vh) scale(1.2);
-  }
+  to { transform:translate(8vw,-5vh) scale(1.2); }
 }
 
 .gridveil {
@@ -108,6 +96,16 @@ button,input {
     linear-gradient(90deg,rgba(120,180,230,.08) 1px,transparent 1px);
   background-size:46px 46px;
   mask-image:linear-gradient(to bottom,black,transparent 85%);
+}
+
+/* LOGO IMAGE */
+
+.site-logo {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
 }
 
 /* LOADING SCREEN */
@@ -130,7 +128,6 @@ button,input {
 }
 
 .load-content {
-  position:relative;
   display:flex;
   flex-direction:column;
   align-items:center;
@@ -140,12 +137,12 @@ button,input {
 }
 
 .load-logo-wrap {
-  width:160px;
-  height:160px;
+  width:190px;
+  height:190px;
   display:grid;
   place-items:center;
   position:relative;
-  margin-bottom:10px;
+  margin-bottom:5px;
 }
 
 .load-ring {
@@ -169,30 +166,12 @@ button,input {
 }
 
 .loading-logo {
-  width:105px;
-  height:105px;
-  border-radius:50%;
+  width:150px;
+  height:150px;
   object-fit:contain;
   position:relative;
   z-index:2;
-  background:#10243a;
-  border:2px solid #45baff88;
-  box-shadow:0 0 35px #168cff55;
-}
-
-.logo-placeholder {
-  display:grid;
-  place-items:center;
-  width:105px;
-  height:105px;
-  border-radius:50%;
-  background:linear-gradient(145deg,#147de9,#0b2340);
-  border:2px solid #54caff;
-  box-shadow:0 0 35px #168cff66;
-  font:900 32px Outfit,sans-serif;
-  color:white;
-  position:relative;
-  z-index:2;
+  filter:drop-shadow(0 0 22px #168cff55);
 }
 
 .load-name {
@@ -202,9 +181,7 @@ button,input {
   margin-top:5px;
 }
 
-.load-name span {
-  color:#31aaff;
-}
+.load-name span { color:#31aaff; }
 
 .load-caption {
   font-size:10px;
@@ -230,13 +207,8 @@ button,input {
   animation:loadbar 2.1s ease forwards;
 }
 
-@keyframes spin {
-  to { transform:rotate(360deg); }
-}
-
-@keyframes loadbar {
-  to { width:100%; }
-}
+@keyframes spin { to { transform:rotate(360deg); } }
+@keyframes loadbar { to { width:100%; } }
 
 /* HEADER */
 
@@ -267,17 +239,12 @@ header {
 }
 
 .brand-logo {
-  width:48px;
-  height:48px;
-  border-radius:50%;
+  width:62px;
+  height:62px;
   display:grid;
   place-items:center;
-  background:linear-gradient(145deg,#168cff,#10325b);
-  border:1px solid #42baff;
-  box-shadow:0 0 22px #087dff55;
-  font:900 17px Outfit;
-  color:white;
   flex-shrink:0;
+  overflow:hidden;
 }
 
 .brand-name {
@@ -286,9 +253,7 @@ header {
   white-space:nowrap;
 }
 
-.brand-name span {
-  color:#36baff;
-}
+.brand-name span { color:#36baff; }
 
 .nav-right {
   display:flex;
@@ -319,7 +284,6 @@ header {
   border-radius:12px;
   padding:11px 16px;
   font-weight:800;
-  box-shadow:0 8px 25px #087dff35;
 }
 
 /* MAIN */
@@ -419,21 +383,19 @@ h1 {
 }
 
 .primary:hover,
-.secondary:hover {
-  transform:translateY(-3px);
-}
+.secondary:hover { transform:translateY(-3px); }
 
 /* HERO ART */
 
 .hero-art {
   position:relative;
-  min-height:320px;
+  min-height:350px;
   display:grid;
   place-items:center;
 }
 
 .orbit {
-  width:min(320px,75vw);
+  width:min(340px,75vw);
   aspect-ratio:1;
   border-radius:50%;
   border:1px solid #48baff45;
@@ -467,17 +429,13 @@ h1 {
 }
 
 .orbit-logo {
-  width:58%;
-  height:58%;
-  border-radius:50%;
+  width:76%;
+  height:76%;
   object-fit:contain;
-  display:grid;
-  place-items:center;
-  background:linear-gradient(145deg,#147de9,#102b4a);
-  border:2px solid #54caff99;
-  box-shadow:0 0 55px #168cff66;
-  font:900 38px Outfit;
-  color:white;
+  display:block;
+  filter:drop-shadow(0 0 28px #168cff66);
+  position:relative;
+  z-index:2;
 }
 
 .float-chip {
@@ -507,22 +465,9 @@ h1 {
   font-size:17px;
 }
 
-.float-chip.one {
-  top:12%;
-  left:0;
-}
-
-.float-chip.two {
-  right:-2%;
-  bottom:17%;
-  animation-delay:-2s;
-}
-
-.float-chip.three {
-  bottom:4%;
-  left:7%;
-  animation-delay:-1s;
-}
+.float-chip.one { top:12%; left:0; }
+.float-chip.two { right:-2%; bottom:17%; animation-delay:-2s; }
+.float-chip.three { bottom:4%; left:7%; animation-delay:-1s; }
 
 @keyframes chipFloat {
   50% { transform:translateY(-9px); }
@@ -711,9 +656,7 @@ h1 {
   transition:transform .4s ease;
 }
 
-.card:hover .platform-thumbnail {
-  transform:scale(1.06);
-}
+.card:hover .platform-thumbnail { transform:scale(1.06); }
 
 .thumbnail-placeholder {
   position:absolute;
@@ -764,9 +707,7 @@ h1 {
   color:#bde8ff;
 }
 
-.card-body {
-  padding:17px 17px 16px;
-}
+.card-body { padding:17px 17px 16px; }
 
 .card-title {
   font:800 19px Outfit;
@@ -800,10 +741,7 @@ h1 {
   padding:5px 8px;
 }
 
-.card-actions {
-  display:flex;
-  gap:9px;
-}
+.card-actions { display:flex; gap:9px; }
 
 .study-btn {
   flex:1;
@@ -918,22 +856,17 @@ footer {
   display:flex;
   justify-content:center;
   align-items:center;
-  gap:10px;
+  gap:12px;
   margin-bottom:8px;
   color:white;
   font:800 17px Outfit;
 }
 
 .footer-logo {
-  width:36px;
-  height:36px;
-  border-radius:50%;
-  display:grid;
-  place-items:center;
-  background:linear-gradient(145deg,#168cff,#10325b);
-  border:1px solid #42baff;
-  font:900 12px Outfit;
-  color:white;
+  width:58px;
+  height:58px;
+  overflow:hidden;
+  flex-shrink:0;
 }
 
 /* BACK TO TOP */
@@ -969,13 +902,9 @@ footer {
     padding-top:45px;
   }
 
-  .hero-art {
-    min-height:290px;
-  }
+  .hero-art { min-height:290px; }
 
-  .cards {
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
+  .cards { grid-template-columns:repeat(2,minmax(0,1fr)); }
 
   .section-head {
     align-items:start;
@@ -984,22 +913,16 @@ footer {
 }
 
 @media(max-width:570px) {
-  .nav {
-    padding:10px 13px;
-  }
+  .nav { padding:10px 13px; }
 
   .brand-logo {
-    width:40px;
-    height:40px;
+    width:48px;
+    height:48px;
   }
 
-  .brand-name {
-    font-size:16px;
-  }
+  .brand-name { font-size:16px; }
 
-  .nav-right {
-    gap:5px;
-  }
+  .nav-right { gap:5px; }
 
   .nav-link {
     padding:9px 10px;
@@ -1011,43 +934,29 @@ footer {
     font-size:12px;
   }
 
-  main {
-    padding:0 14px 48px;
-  }
+  main { padding:0 14px 48px; }
 
   .hero {
     padding-top:38px;
     gap:8px;
   }
 
-  h1 {
-    letter-spacing:-1.5px;
-  }
+  h1 { letter-spacing:-1.5px; }
 
-  .hero-copy {
-    font-size:15px;
-  }
+  .hero-copy { font-size:15px; }
 
   .cards {
     grid-template-columns:1fr;
     gap:14px;
   }
 
-  .card-banner {
-    height:150px;
-  }
+  .card-banner { height:150px; }
 
-  .section-head {
-    margin-top:22px;
-  }
+  .section-head { margin-top:22px; }
 
-  .toolbar {
-    align-items:stretch;
-  }
+  .toolbar { align-items:stretch; }
 
-  .tabs {
-    width:100%;
-  }
+  .tabs { width:100%; }
 
   .tab {
     flex:1;
@@ -1055,21 +964,13 @@ footer {
     font-size:12px;
   }
 
-  .search {
-    width:100%;
-  }
+  .search { width:100%; }
 
-  .material-panel {
-    padding:23px 19px;
-  }
+  .material-panel { padding:23px 19px; }
 
-  .material-icon {
-    font-size:48px;
-  }
+  .material-icon { font-size:48px; }
 
-  .material-panel h2 {
-    font-size:24px;
-  }
+  .material-panel h2 { font-size:24px; }
 
   .float-chip {
     padding:9px 10px;
@@ -1082,8 +983,16 @@ footer {
     font-size:14px;
   }
 
-  .float-chip.two {
-    right:0;
+  .float-chip.two { right:0; }
+
+  .load-logo-wrap {
+    width:170px;
+    height:170px;
+  }
+
+  .loading-logo {
+    width:135px;
+    height:135px;
   }
 }
 
@@ -1107,12 +1016,15 @@ footer {
 <!-- LOADING SCREEN -->
 
 <div id="loading" aria-label="Loading Paul Zeeshan Study Hub">
-
   <div class="load-content">
 
     <div class="load-logo-wrap">
       <div class="load-ring"></div>
-      <div class="logo-placeholder">PZ</div>
+      <img
+        src="/assets/pz-logo.png"
+        class="loading-logo"
+        alt="Paul Zeeshan Logo"
+      >
     </div>
 
     <div class="load-name">
@@ -1137,7 +1049,9 @@ footer {
 
   <a class="brand" href="#" aria-label="Paul Zeeshan home">
 
-    <div class="brand-logo">PZ</div>
+    <div class="brand-logo">
+      <img src="/assets/pz-logo.png" class="site-logo" alt="Paul Zeeshan">
+    </div>
 
     <span class="brand-name">
       PAUL <span>ZEESHAN</span>
@@ -1221,7 +1135,11 @@ footer {
   <div class="hero-art">
 
     <div class="orbit">
-      <div class="orbit-logo">PZ</div>
+      <img
+        src="/assets/pz-logo.png"
+        class="orbit-logo"
+        alt="Paul Zeeshan Logo"
+      >
     </div>
 
     <div class="float-chip one">
@@ -1339,7 +1257,9 @@ footer {
 <footer>
 
   <div class="footer-brand">
-    <div class="footer-logo">PZ</div>
+    <div class="footer-logo">
+      <img src="/assets/pz-logo.png" class="site-logo" alt="Paul Zeeshan">
+    </div>
     PAUL ZEESHAN
   </div>
 
@@ -1499,11 +1419,8 @@ function render() {
   grid.innerHTML = "";
 
   document.getElementById("platformCount").textContent = platforms.length;
-
   document.getElementById("allCount").textContent = platforms.length;
-
   document.getElementById("savedCount").textContent = saved.size;
-
   document.getElementById("savedTabCount").textContent = saved.size;
 
   document.getElementById("allTab").classList.toggle(
@@ -1519,7 +1436,6 @@ function render() {
   if (!visible.length) {
 
     const empty = document.createElement("div");
-
     empty.className = "empty";
 
     const heading = document.createElement("b");
@@ -1537,11 +1453,9 @@ function render() {
         : "Try another search term.";
 
     empty.append(heading, message);
-
     grid.appendChild(empty);
 
     return;
-
   }
 
   visible.forEach(p => {
@@ -1549,16 +1463,13 @@ function render() {
     const isSaved = saved.has(p.id);
 
     const card = document.createElement("article");
-
     card.className = "card";
 
     const banner = document.createElement("div");
-
     banner.className = "card-banner";
     banner.style.setProperty("--glow", p.glow);
 
     const label = document.createElement("span");
-
     label.className = "card-label";
     label.textContent = p.tag;
 
@@ -1589,60 +1500,48 @@ function render() {
     function addPlaceholder() {
 
       const placeholder = document.createElement("div");
-
       placeholder.className = "thumbnail-placeholder";
 
       const mark = document.createElement("div");
-
       mark.className = "thumbnail-mark";
       mark.textContent = p.mark;
 
       const hint = document.createElement("div");
-
       hint.className = "thumbnail-hint";
       hint.textContent = "THUMBNAIL COMING SOON";
 
       placeholder.append(mark, hint);
-
       banner.appendChild(placeholder);
 
     }
 
     const body = document.createElement("div");
-
     body.className = "card-body";
 
     const title = document.createElement("h3");
-
     title.className = "card-title";
     title.textContent = p.name;
 
     const desc = document.createElement("p");
-
     desc.className = "card-desc";
     desc.textContent = p.desc;
 
     const meta = document.createElement("div");
-
     meta.className = "card-meta";
 
     const external = document.createElement("span");
-
     external.textContent = "↗ External learning website";
 
     const free = document.createElement("span");
-
     free.className = "free";
     free.textContent = "OPEN ACCESS";
 
     meta.append(external, free);
 
     const actions = document.createElement("div");
-
     actions.className = "card-actions";
 
     const study = document.createElement("a");
-
     study.className = "study-btn";
     study.href = p.url;
     study.target = "_blank";
@@ -1650,7 +1549,6 @@ function render() {
     study.textContent = "Study Now ↗";
 
     const save = document.createElement("button");
-
     save.className = "save-btn" + (isSaved ? " saved" : "");
     save.type = "button";
     save.textContent = isSaved ? "★" : "☆";
@@ -1676,11 +1574,8 @@ function render() {
     });
 
     actions.append(study, save);
-
     body.append(title, desc, meta, actions);
-
     card.append(banner, body);
-
     grid.appendChild(card);
 
   });
@@ -1690,17 +1585,13 @@ function render() {
 /* FILTER BUTTONS */
 
 document.getElementById("allTab").addEventListener("click", () => {
-
   active = "all";
   render();
-
 });
 
 document.getElementById("savedTab").addEventListener("click", () => {
-
   active = "saved";
   render();
-
 });
 
 /* SEARCH */
@@ -1716,31 +1607,31 @@ document.getElementById("year").textContent =
 
 const loading = document.getElementById("loading");
 
+function hideLoading() {
+  loading.classList.add("hide");
+}
+
 window.addEventListener("load", () => {
-
-  setTimeout(() => {
-    loading.classList.add("hide");
-  }, 1900);
-
+  setTimeout(hideLoading, 1900);
 });
+
+/* Prevent loading screen from staying forever */
+
+setTimeout(hideLoading, 5000);
 
 /* BACK TO TOP */
 
 const topBtn = document.getElementById("toTop");
 
 window.addEventListener("scroll", () => {
-
   topBtn.classList.toggle("show", scrollY > 450);
-
 }, {passive:true});
 
 topBtn.addEventListener("click", () => {
-
   scrollTo({
     top:0,
     behavior:"smooth"
   });
-
 });
 
 /* INITIALIZE */
